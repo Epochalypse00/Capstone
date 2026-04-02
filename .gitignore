@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+
+venv/
+.env/
+
+data/raw/
+data/processed/
+
+weights/
+checkpoints/
+
+outputs/
+
+.ipynb_checkpoints/
